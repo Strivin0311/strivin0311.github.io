@@ -66,7 +66,7 @@ export const linkGroups = [
     { title: 'MagiMoE', url: 'https://github.com/SandAI-org/MagiMoE', icon: 'MM', description: { en: 'Mixture-of-experts kernels and systems.', zh: 'Mixture-of-Experts 算子与系统。' } },
     { title: 'Odin', url: 'https://github.com/world-sim-dev/odin', icon: 'OD', description: { en: 'Training infrastructure and development.', zh: '训练基础设施与日常开发。' } },
     { title: 'Magicore', url: 'https://github.com/world-sim-dev/magicore', icon: 'MC', description: { en: 'The home of integrated training workflows.', zh: '集成训练工作流与实验开发。' } },
-    { title: 'Kian', url: 'https://github.com/SandAI-org/kian/tree/dev_kato', icon: 'KI', description: { en: 'My dev_kato branch for everyday automation.', zh: '日常自动化服务所在的 dev_kato 分支。' } },
+    { title: 'Kian Agent', url: 'https://github.com/Strivin0311/kian-agent', icon: 'KI', description: { en: 'My private repository for everyday automation and review tools.', zh: '日常自动化和评审工具的私有仓库。' } },
     { title: 'Alchemy', url: 'https://github.com/world-sim-dev/alchemy/tree/dev_kato', icon: 'AL', description: { en: 'My dev_kato branch for experiment operations.', zh: '实验运维相关的 dev_kato 分支。' } },
     { title: 'AI Agent Contexts', url: 'https://github.com/Strivin0311/ai-agent-contexts', icon: 'AC', description: { en: 'A shared home for agent context and handoffs.', zh: 'Agent 上下文、交接与知识的共享仓库。' } },
   ] },
